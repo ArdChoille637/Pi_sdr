@@ -1,5 +1,6 @@
 # Python virtual environment
 venv/
+.venv/
 
 # Satellite data directory (likely contains large files)
 satellite_data/
